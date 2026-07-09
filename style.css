@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    color: white;
+}
+
+header{
+    width: 100%;
+    height: 100px;
+    background-color: rgb(16, 16, 16);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header .img{
+    width: 20%;
+    height: 100%;
+    background-image: url(./Jul\ 9\,\ 2026\,\ 04_52_08\ PM.png);
+    background-size: cover;
+    background-position: center;
+border-radius: 20px;
+padding: 10px 10px;
+
+}
+.links{
+    display: flex;
+    gap: 50px;
+
+}
+.links a{
+    text-decoration: none;
+    color:white;
+    font-size: 16px;
+    font font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-weight: 500;
+}
+.btn1{
+    size: 1000px;
+    background-color: rgb(29, 28, 28);
+    color: white;
+    border-radius: 20px;
+    padding: 10px 20px;
+}
+.text {
+    height: 90px;
+    width: 100%;
+    color: white;
+    justify-content: center;
+    padding: 0px 109px;
+    gap: 10px;
+    font-size: 80px;
+}
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 100px 200px;
+    color: antiquewhite;
+}
+.btn button{
+    padding: 10px 20px;
+  border:none ;
+border-radius: 30px;
+background-color: rgb(32, 28, 28);
+justify-content: center;
+color: aliceblue;
+
+}
+ #all{
+    background-color: orangered;
+}
+
+
+
+
+#section2 {
+width: 100%;
+height: 100%;
+font-family: Arial, Helvetica, sans-serif;
+padding: 0px 0px;
+}
+.marquee-div {
+    width: 100%;
+    height: 100%;
+  display: flex;
+  gap: 2px;
+    
+}
+.card{
+    width: 34%;
+    height: 400px;
+   background-color: rgb(35, 34, 34);
+    border-radius: 15px;
+    padding: 5px 10px;
+}
+.card .maque-imag-div{
+    width: 100%;
+    height:70% ;
+  background-image: url(./cat.png);
+background-size: cover;
+background-position: center;
+border-radius: 20px;
+}
+.card .marque-text{
+    gap: 10px;
+    margin-top: 5px;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+
+.card1{
+    width: 34%;
+    height: 400px;
+   background-color: rgb(14, 14, 14);
+    border-radius: 15px;
+    padding: 5px 10px;
+}
+.card1 .maque-imag-div1{
+    width: 100%;
+    height:70% ;
+  background-image: url(./chair.png);
+background-size: cover;
+background-position: center;
+border-radius: 20px;
+}
+.card1 .marque-text1{
+  gap: 10px;
+    margin-top: 5px;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.card2{
+    width: 34%;
+    height:400px;
+   background-color: black;
+    border-radius: 15px;
+    padding: 5px 10px;
+}
+.card2 .maque-imag-div2{
+    width: 100%;
+    height:70% ;
+  background-image: url(./glass.png);
+background-size: cover;
+background-position: center;
+border-radius: 20px;
+}
+.card2 .marque-text2{
+   gap: 10px;
+    margin-top: 5px;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+
+
+.heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100PX 100PX;
+    flex-direction: column;
+    gap: 10px;
+}
+.heading h1{
+    font-size: 80px;
+}
+    .heading h3{
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+}
+#tech{
+size: 20px;
+background-color: transparent;
+background-color: orangered;
+color: aliceblue;
+border-radius: 30px;
+padding: 10px 25px;
+}
+#SaaS{
+ text-size-adjust: 50px;
+background-color: transparent;
+background-color: orangered;
+color: aliceblue;
+border-radius: 30px;
+padding: 10px 25px;
+}
+#mark{
+    size: 20px;
+background-color: transparent;
+background-color: orangered;
+color: aliceblue;
+border-radius: 30px;
+padding: 10px 25px;
+}
+#aaa{
+    height: 100%;
+}
